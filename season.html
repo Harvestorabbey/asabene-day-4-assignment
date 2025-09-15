@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Season</title>
+</head>
+<body>
+    <div class="container">
+        <h1> season checker</h1>
+        <input type="text" id="season">
+        <button onclick="checkseason()"> Check Season</button>
+        <output id="output"></output>
+    </div>
+</body>
+</html>
+<script>
+    function checkseason() {
+        let season = document.querySelector("#season").value.trim().toLowerCase()
+        let output = document.querySelector("#output")
+        console.log();
+
+        if ( season === "september" || season === `october` || season ===  `november`) {
+            output.innerHTML = `Autumn`;
+            console.log(output.innerHTML);
+            
+        }else if
+        ( season === `december` || season === `january` || season ===  `february`) {
+            output.innerHTML = `Winter`;
+            console.log(output.innerHTML);
+            
+        }
+        else if ( season === `march` || season ===  `april`|| season ===  `may`) {
+            output.innerHTML = `Spring`;
+            console.log(output.innerHTML);
+            
+        }
+       else if (season === `june` || season ===  `july` || season === `august`) {
+            output.innerHTML = `Summer`;
+            console.log(output.innerHTML);
+            
+        }
+    }
+     
+
+       style = document.createElement('style');
+  style.innerHTML = `
+    
+ body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+            .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+      
+       .container input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+      .container h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+              #output {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+}
+      .container button {
+      width: 50%;
+      margin: 0 0 0 90px;
+      padding: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 500px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+        .container button:hover {
+      background: #45a049;
+    }
+
+  `;
+  document.head.appendChild(style);
+
+</script>

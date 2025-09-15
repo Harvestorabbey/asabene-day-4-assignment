@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Days of the week</title>
+</head>
+<body>
+    <div class="container">
+        <h1> Day checker</h1>
+        <input type="text" id="day">
+        <button onclick="checkday()"> Check Day</button>
+        <output id="output"></output>
+    </div>
+</body>
+</html>
+<script>
+    function checkday() {
+        let day = document.querySelector("#day").value.trim().toLowerCase()
+        let output = document.querySelector("#output")
+        console.log();
+
+        if ( day === "monday" || day === "tuesday" || day ===  `wednesday` || day ===  `thursday` || day ===  `friday`) {
+            output.innerHTML = (`${day} is a working day`);
+            console.log(output.innerHTML);
+            
+        }else if
+        ( day === `saturday` || day === `sunday` ) {
+            output.innerHTML = (`${day} is a weekend`);
+            console.log(output.innerHTML);
+            
+        }
+    }
+     
+
+       style = document.createElement('style');
+  style.innerHTML = `
+    
+ body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+            .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+          #output {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+}
+       .container input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+      .container h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+      .container button {
+      width: 50%;
+      margin: 0 0 0 90px;
+      padding: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 500px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+        .container button:hover {
+      background: #45a049;
+    }
+
+  `;
+  document.head.appendChild(style);
+
+</script>

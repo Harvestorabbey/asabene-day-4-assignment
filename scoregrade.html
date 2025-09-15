@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grading scores</title>
+</head>
+<body>
+    <div class="container">
+        <h1> Grader</h1>
+        <input type="number" id="score">
+        <button onclick="checkgrade()"> Check grade</button>
+        <output id="output"></output>
+    </div>
+</body>
+</html>
+<script>
+ function checkgrade() {
+    let userscore = document.querySelector(`#score`).value.trim()
+    let output = document.querySelector(`#output`)
+    console.log();
+    
+
+ if( userscore > 80) {
+     output.innerHTML = `your grade is A`; 
+     console.log(output.innerHTML);
+    }
+else if (userscore >= 70 && userscore < 80) {
+     output.innerHTML = "your grade is B";
+     console.log(output.innerHTML);
+}
+else if (userscore >= 60 && userscore < 70) {
+     output.innerHTML = "your grade is C";
+     console.log(output.innerHTML);
+}
+else if (userscore >= 50 && userscore < 60) {
+     output.innerHTML = "your grade is D";
+     console.log(output.innerHTML);
+}
+else if (userscore < 50) {
+ output.innerHTML = "your grade is F";
+ console.log(output.innerHTML);
+}
+ }
+  style = document.createElement('style');
+  style.innerHTML = `
+    
+ body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+            .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+              #output {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+}
+      
+       .container input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+      .container h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+      .container button {
+      width: 70%;
+      margin: 0 0 0 90px;
+      padding: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 500px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+        .container button:hover {
+      background: #45a049;
+    }
+
+  `;
+  document.head.appendChild(style);
+</script>
